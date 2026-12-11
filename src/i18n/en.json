@@ -1,0 +1,162 @@
+{
+  "appName": "WG Putzplan",
+  "common": {
+    "loading": "Please wait…",
+    "cancel": "Cancel",
+    "tryAgain": "Try again",
+    "close": "Close",
+    "save": "Save"
+  },
+  "errors": {
+    "generic": "Something went wrong. Please try again."
+  },
+  "nav": {
+    "thisWeek": "This week",
+    "rotation": "Rotation",
+    "stats": "Stats",
+    "myWg": "My WG"
+  },
+  "chores": {
+    "kitchen": "Kitchen",
+    "bathroom": "Bathroom",
+    "trash": "Trash",
+    "vacuuming": "Vacuuming",
+    "mopping": "Mopping",
+    "dishes": "Dishes",
+    "recycling": "Recycling",
+    "hallway": "Hallway & stairs",
+    "fridge": "Fridge",
+    "windows": "Windows",
+    "plants": "Plants",
+    "shopping": "Shopping"
+  },
+  "welcome": {
+    "previewLabel": "This week",
+    "previewText": "{{chore}} is yours",
+    "heading": "Fair chores for your WG.",
+    "subtext": "Everyone takes turns automatically. You only see what is yours this week.",
+    "createButton": "Create a WG",
+    "joinButton": "I have an invite code"
+  },
+  "create": {
+    "step": "Step 1 of 2",
+    "heading": "Create your WG",
+    "subtext": "You will get an invite link to share with your flatmates.",
+    "wgName": "WG name",
+    "yourName": "Your name",
+    "starterChores": "Starter chores",
+    "choresHint": "You can change these later in My WG.",
+    "submit": "Create WG",
+    "selectedCount_one": "{{count}} selected",
+    "selectedCount_other": "{{count}} selected",
+    "addOwnPlaceholder": "+ Add your own",
+    "addButton": "Add",
+    "removeChore": "Remove {{chore}}",
+    "choreAlreadyAdded": "{{chore}} is already in the list.",
+    "pickAtLeastOne": "Pick at least 1 chore to continue.",
+    "choreAlreadyExists": "{{chore}} already exists in your WG."
+  },
+  "share": {
+    "step": "Step 2 of 2",
+    "heading": "{{name}} is ready",
+    "subtext": "Send this link to your flatmates. They tap it, type their name, done.",
+    "inviteCode": "Invite code",
+    "copy": "Copy link",
+    "copied": "Copied!",
+    "copyFailed": "Could not copy the link. Please copy it by hand.",
+    "share": "Share…",
+    "shareText": "Join our WG on WG Putzplan:",
+    "goToPlan": "Go to my plan"
+  },
+  "join": {
+    "label": "You are invited",
+    "heading": "Join your WG",
+    "inviteCode": "Invite code",
+    "inviteCodeHint": "Filled in from your link. You can also type it.",
+    "yourName": "Your name",
+    "yourNameHint": "This is how your flatmates will see you.",
+    "submit": "Join WG",
+    "footer": "No code? Ask a flatmate for the invite link."
+  },
+  "pages": {
+    "thisWeek": "This week",
+    "rotation": "Rotation",
+    "stats": "Stats",
+    "myWg": "My WG"
+  },
+  "thisWeek": {
+    "hi": "Hi {{name}}",
+    "subtitle": "{{wg}} · Week {{week}} · {{range}}",
+    "yourTurn": "Your turn this week",
+    "choresLeft_one": "{{count}} chore left",
+    "choresLeft_other": "{{count}} chores left",
+    "allDone": "All done this week 🎉",
+    "nothingForYou": "Nothing for you this week 🙌",
+    "dueSunday": "Due Sun",
+    "markDoneLabel": "Mark {{chore}} as done",
+    "confirmQuestion": "Mark {{chore}} as done?",
+    "confirmYes": "Yes, done",
+    "wholeWg": "Whole WG",
+    "seeStats": "See stats",
+    "you": "You",
+    "done": "Done",
+    "open": "Open",
+    "nextWeek": "Next week",
+    "doneThisWeek": "Done this week",
+    "flatmates": "Flatmates",
+    "empty": "No chores yet – add some in My WG"
+  },
+  "rotation": {
+    "heading": "Rotation",
+    "subtitle": "Next 4 weeks, planned automatically",
+    "explanation": "Chores move one person forward every Monday, so everyone gets every chore.",
+    "onlyMine": "Only my chores",
+    "weekShort": "W{{week}}",
+    "now": "Now",
+    "yourCount_one": "You: {{count}} chore",
+    "yourCount_other": "You: {{count}} chores",
+    "nothingForYou": "Nothing for you this week"
+  },
+  "myWg": {
+    "yourWg": "Your WG",
+    "inviteHint": "Send the link to new flatmates. They tap it, type their name, done.",
+    "flatmates": "Flatmates",
+    "flatmatesCount_one": "{{count}} person",
+    "flatmatesCount_other": "{{count}} people",
+    "leaveHint": "Want to leave? Tap your avatar and choose \"Leave WG\".",
+    "chores": "Chores",
+    "choresCount_one": "{{count}} chore in the rotation",
+    "choresCount_other": "{{count}} chores in the rotation",
+    "noChores": "No chores yet – add some with \"+ Add chore\".",
+    "addChore": "Add chore",
+    "addHint": "New chores join the rotation from next week.",
+    "addSelected_one": "Add {{count}} chore",
+    "addSelected_other": "Add {{count}} chores",
+    "choreMenu": "Options for {{chore}}",
+    "rename": "Rename",
+    "renameHint": "Enter to save, Esc to cancel",
+    "delete": "Delete",
+    "deleteQuestion": "Delete {{chore}}? It's removed from this week's plan and all future weeks."
+  },
+  "profile": {
+    "title": "Your profile",
+    "yourName": "Your name",
+    "editName": "Edit name",
+    "language": "Language",
+    "leave": "Leave WG",
+    "yourWg": "your WG",
+    "leaveQuestion": "Leave {{wg}}?",
+    "leaveText": "Your chores go to the others from next week. You can join again with the invite code."
+  },
+  "stats": {
+    "heading": "Stats",
+    "subtitle": "Who's keeping the flat clean",
+    "thisWeek": "This week",
+    "doneOfTotal": "{{done}} of {{total}} chores done",
+    "percentDone": "{{percent}}% done",
+    "allTime": "All time",
+    "allTimeHint": "Chores done since the WG started",
+    "top": "Top cleaner",
+    "empty": "No chores done yet – tick your first one on This week"
+  }
+}

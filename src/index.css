@@ -1,0 +1,130 @@
+@import "tailwindcss";
+
+/*
+  Design tokens.
+  Every --color-* below becomes a Tailwind class, e.g. bg-hero, text-muted, border-ink.
+*/
+@theme {
+  /* Base colors */
+  --color-ink: #101014;      /* main text + borders */
+  --color-page: #eef2ff;     /* page background behind the white cards */
+  --color-muted: #5a5a66;    /* secondary text */
+  --color-hero: #ff8a5c;     /* orange, main accent */
+  --color-secondary: #8ec5ff; /* blue */
+
+  /* Chore colors */
+  --color-kitchen: #ffb4c8;
+  --color-bathroom: #b9f0cf;
+  --color-trash: #a9dcff;
+  --color-vacuuming: #d6c8ff;
+  --color-mopping: #b5ecf2;
+  --color-dishes: #ffd6a8;
+  --color-recycling: #c9eaa6;
+  --color-hallway: #f5d0e9;
+  --color-fridge: #cfe3ff;
+  --color-windows: #fff1a8;
+  --color-plants: #a8e6c4;
+  --color-shopping: #ffc9b0;
+  --color-chore-neutral: #e6e6ea; /* custom chores */
+
+  /* Fonts: font-heading, font-sans */
+  --font-heading: "Bricolage Grotesque", system-ui, sans-serif;
+  --font-sans: "Inter", system-ui, sans-serif;
+
+  /* Hard shadow: shadow-hard */
+  --shadow-hard: 4px 4px 0 #101014;
+
+  /* Animations for the Profile sheet: animate-sheet-up (mobile), animate-pop-in (desktop) */
+  --animate-sheet-up: sheet-up 220ms ease-out;
+  --animate-pop-in: pop-in 160ms ease-out;
+
+  @keyframes sheet-up {
+    from { transform: translateY(100%); }
+    to { transform: translateY(0); }
+  }
+  @keyframes pop-in {
+    from { opacity: 0; transform: scale(0.96); }
+    to { opacity: 1; transform: scale(1); }
+  }
+}
+
+/* The "tiled wall" color. Change it here and the wall on "This week" follows. */
+:root {
+  --wall-color: #bfddff;
+}
+
+/* Reusable helper classes */
+@utility border-ink-2 {
+  border: 2px solid var(--color-ink);
+}
+
+@layer base {
+  body {
+    background-color: var(--color-page);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-heading);
+    font-weight: 800;
+  }
+}
+
+/* Buttons, inputs and labels used across the app (use them like normal classes) */
+@utility btn {
+  @apply w-full rounded-xl border-ink-2 px-5 py-3 font-semibold transition;
+  @apply disabled:cursor-not-allowed disabled:opacity-50;
+}
+@utility btn-primary {
+  @apply btn bg-ink text-white shadow-hard;
+}
+@utility btn-secondary {
+  @apply btn bg-white text-ink hover:bg-secondary;
+}
+/* Red buttons for "Leave WG" */
+@utility btn-danger {
+  @apply btn bg-red-700 text-white shadow-hard;
+  border-color: var(--color-red-700);
+}
+@utility btn-danger-outline {
+  @apply btn bg-white text-red-700 hover:bg-red-50;
+  border-color: var(--color-red-700);
+}
+@utility input {
+  @apply w-full rounded-xl border-ink-2 bg-white px-4 py-3 outline-none focus:shadow-hard;
+}
+@utility label-small {
+  @apply text-xs font-bold tracking-widest text-muted uppercase;
+}
+
+/* Blue "tiled wall" panel with white grout lines (used on "This week") */
+@utility tiled-wall {
+  position: relative;
+  padding: 20px;
+  border: 2px solid var(--color-ink);
+  border-radius: 26px;
+  box-shadow: 4px 4px 0 var(--color-ink);
+  background-color: var(--wall-color);
+  background-image:
+    linear-gradient(to right, white 3px, transparent 3px),
+    linear-gradient(to bottom, white 3px, transparent 3px);
+  background-size: 52px 52px;
+
+  @variant lg {
+    border-radius: 28px;
+    box-shadow: 6px 6px 0 var(--color-ink);
+  }
+}
+
+/* Yellow tape strip stuck on the top edge of the wall */
+@utility tape {
+  position: absolute;
+  top: -12px;
+  left: 50%;
+  width: 96px;
+  height: 24px;
+  background-color: #ffe08a;
+  border: 2px solid var(--color-ink);
+  transform: translateX(-50%) rotate(-3deg);
+}

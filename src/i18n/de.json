@@ -1,0 +1,162 @@
+{
+  "appName": "WG Putzplan",
+  "common": {
+    "loading": "Bitte warten…",
+    "cancel": "Abbrechen",
+    "tryAgain": "Nochmal versuchen",
+    "close": "Schließen",
+    "save": "Speichern"
+  },
+  "errors": {
+    "generic": "Etwas ist schiefgelaufen. Bitte versuch es nochmal."
+  },
+  "nav": {
+    "thisWeek": "Diese Woche",
+    "rotation": "Rotation",
+    "stats": "Statistik",
+    "myWg": "Meine WG"
+  },
+  "chores": {
+    "kitchen": "Küche",
+    "bathroom": "Bad",
+    "trash": "Müll",
+    "vacuuming": "Staubsaugen",
+    "mopping": "Wischen",
+    "dishes": "Abwasch",
+    "recycling": "Altglas & Papier",
+    "hallway": "Treppenhaus",
+    "fridge": "Kühlschrank",
+    "windows": "Fenster",
+    "plants": "Pflanzen",
+    "shopping": "Einkaufen"
+  },
+  "welcome": {
+    "previewLabel": "Diese Woche",
+    "previewText": "{{chore}} ist deins",
+    "heading": "Faire Aufgaben für deine WG.",
+    "subtext": "Alle sind automatisch abwechselnd dran. Du siehst nur, was diese Woche deins ist.",
+    "createButton": "WG erstellen",
+    "joinButton": "Ich habe einen Einladungscode"
+  },
+  "create": {
+    "step": "Schritt 1 von 2",
+    "heading": "Erstelle deine WG",
+    "subtext": "Du bekommst einen Einladungslink für deine Mitbewohner.",
+    "wgName": "Name der WG",
+    "yourName": "Dein Name",
+    "starterChores": "Start-Aufgaben",
+    "choresHint": "Du kannst sie später in Meine WG ändern.",
+    "submit": "WG erstellen",
+    "selectedCount_one": "{{count}} ausgewählt",
+    "selectedCount_other": "{{count}} ausgewählt",
+    "addOwnPlaceholder": "+ Eigene hinzufügen",
+    "addButton": "Hinzufügen",
+    "removeChore": "{{chore}} entfernen",
+    "choreAlreadyAdded": "{{chore}} ist schon in der Liste.",
+    "pickAtLeastOne": "Wähl mindestens 1 Aufgabe aus.",
+    "choreAlreadyExists": "{{chore}} gibt es in deiner WG schon."
+  },
+  "share": {
+    "step": "Schritt 2 von 2",
+    "heading": "{{name}} ist bereit",
+    "subtext": "Schick diesen Link an deine Mitbewohner. Antippen, Namen eingeben, fertig.",
+    "inviteCode": "Einladungscode",
+    "copy": "Link kopieren",
+    "copied": "Kopiert!",
+    "copyFailed": "Link konnte nicht kopiert werden. Bitte kopier ihn von Hand.",
+    "share": "Teilen…",
+    "shareText": "Tritt unserer WG bei WG Putzplan bei:",
+    "goToPlan": "Zu meinem Plan"
+  },
+  "join": {
+    "label": "Du bist eingeladen",
+    "heading": "Tritt deiner WG bei",
+    "inviteCode": "Einladungscode",
+    "inviteCodeHint": "Aus deinem Link übernommen. Du kannst ihn auch eintippen.",
+    "yourName": "Dein Name",
+    "yourNameHint": "So sehen dich deine Mitbewohner.",
+    "submit": "WG beitreten",
+    "footer": "Kein Code? Frag eine Mitbewohnerin oder einen Mitbewohner nach dem Einladungslink."
+  },
+  "pages": {
+    "thisWeek": "Diese Woche",
+    "rotation": "Rotation",
+    "stats": "Statistik",
+    "myWg": "Meine WG"
+  },
+  "thisWeek": {
+    "hi": "Hi {{name}}",
+    "subtitle": "{{wg}} · KW {{week}} · {{range}}",
+    "yourTurn": "Du bist diese Woche dran",
+    "choresLeft_one": "Noch {{count}} Aufgabe",
+    "choresLeft_other": "Noch {{count}} Aufgaben",
+    "allDone": "Diese Woche alles erledigt 🎉",
+    "nothingForYou": "Diese Woche hast du frei 🙌",
+    "dueSunday": "Fällig So",
+    "markDoneLabel": "{{chore}} als erledigt markieren",
+    "confirmQuestion": "{{chore}} als erledigt markieren?",
+    "confirmYes": "Ja, erledigt",
+    "wholeWg": "Ganze WG",
+    "seeStats": "Zur Statistik",
+    "you": "Du",
+    "done": "Erledigt",
+    "open": "Offen",
+    "nextWeek": "Nächste Woche",
+    "doneThisWeek": "Diese Woche erledigt",
+    "flatmates": "Mitbewohner",
+    "empty": "Noch keine Aufgaben – füg welche in Meine WG hinzu"
+  },
+  "rotation": {
+    "heading": "Rotation",
+    "subtitle": "Nächste 4 Wochen, automatisch geplant",
+    "explanation": "Jeden Montag rücken die Aufgaben eine Person weiter, so kommt jede Aufgabe bei allen vorbei.",
+    "onlyMine": "Nur meine Aufgaben",
+    "weekShort": "KW{{week}}",
+    "now": "Jetzt",
+    "yourCount_one": "Du: {{count}} Aufgabe",
+    "yourCount_other": "Du: {{count}} Aufgaben",
+    "nothingForYou": "Diese Woche nichts für dich"
+  },
+  "myWg": {
+    "yourWg": "Deine WG",
+    "inviteHint": "Schick den Link an neue Mitbewohner. Antippen, Namen eingeben, fertig.",
+    "flatmates": "Mitbewohner",
+    "flatmatesCount_one": "{{count}} Person",
+    "flatmatesCount_other": "{{count}} Personen",
+    "leaveHint": "Du willst ausziehen? Tipp auf deinen Avatar und wähl „WG verlassen“.",
+    "chores": "Aufgaben",
+    "choresCount_one": "{{count}} Aufgabe in der Rotation",
+    "choresCount_other": "{{count}} Aufgaben in der Rotation",
+    "noChores": "Noch keine Aufgaben – füg welche mit „+ Aufgabe“ hinzu.",
+    "addChore": "Aufgabe",
+    "addHint": "Neue Aufgaben kommen ab nächster Woche in die Rotation.",
+    "addSelected_one": "{{count}} Aufgabe hinzufügen",
+    "addSelected_other": "{{count}} Aufgaben hinzufügen",
+    "choreMenu": "Optionen für {{chore}}",
+    "rename": "Umbenennen",
+    "renameHint": "Enter zum Speichern, Esc zum Abbrechen",
+    "delete": "Löschen",
+    "deleteQuestion": "{{chore}} löschen? Die Aufgabe verschwindet aus dem Plan dieser Woche und allen künftigen Wochen."
+  },
+  "profile": {
+    "title": "Dein Profil",
+    "yourName": "Dein Name",
+    "editName": "Namen ändern",
+    "language": "Sprache",
+    "leave": "WG verlassen",
+    "yourWg": "deine WG",
+    "leaveQuestion": "{{wg}} verlassen?",
+    "leaveText": "Deine Aufgaben gehen ab nächster Woche an die anderen. Mit dem Einladungscode kannst du wieder beitreten."
+  },
+  "stats": {
+    "heading": "Statistik",
+    "subtitle": "Wer hält die Wohnung sauber",
+    "thisWeek": "Diese Woche",
+    "doneOfTotal": "{{done}} von {{total}} Aufgaben erledigt",
+    "percentDone": "{{percent}} % erledigt",
+    "allTime": "Gesamt",
+    "allTimeHint": "Erledigte Aufgaben seit Gründung der WG",
+    "top": "Putz-Champion",
+    "empty": "Noch nichts erledigt – hak deine erste Aufgabe unter Diese Woche ab"
+  }
+}
