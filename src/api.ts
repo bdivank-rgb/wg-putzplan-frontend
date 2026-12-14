@@ -28,6 +28,7 @@ export type CleaningTask = {
 }
 
 export type PlanEntry = {
+  taskId: number
   taskName: string
   flatmateId: number
   flatmateName: string
@@ -157,6 +158,16 @@ export function getPlan(householdId: number, date?: string) {
 
 export function getPlanPreview(householdId: number) {
   return request<PlanPreview>(`/api/plan/preview?householdId=${householdId}`)
+}
+
+// Change who does which chore in one week (this week or a later one).
+// weekStart is that week's Monday, format "YYYY-MM-DD".
+export function editWeek(
+  householdId: number,
+  weekStart: string,
+  entries: { taskId: number; flatmateId: number }[],
+) {
+  return request<PlanEntry[]>('/api/plan/week', 'PUT', { householdId, weekStart, entries })
 }
 
 // ---------- Assignments ----------

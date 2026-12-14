@@ -115,7 +115,12 @@
     "now": "Now",
     "yourCount_one": "You: {{count}} chore",
     "yourCount_other": "You: {{count}} chores",
-    "nothingForYou": "Nothing for you this week"
+    "nothingForYou": "Nothing for you this week",
+    "edit": "Edit week",
+    "editLabel": "Edit week {{week}}",
+    "editHint": "Pick who does each chore this week. Later weeks keep rotating as usual.",
+    "whoDoes": "Who does {{chore}}?",
+    "saving": "Saving…"
   },
   "myWg": {
     "yourWg": "Your WG",

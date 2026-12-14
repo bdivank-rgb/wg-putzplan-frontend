@@ -115,7 +115,12 @@
     "now": "Jetzt",
     "yourCount_one": "Du: {{count}} Aufgabe",
     "yourCount_other": "Du: {{count}} Aufgaben",
-    "nothingForYou": "Diese Woche nichts für dich"
+    "nothingForYou": "Diese Woche nichts für dich",
+    "edit": "Woche bearbeiten",
+    "editLabel": "KW{{week}} bearbeiten",
+    "editHint": "Wähle, wer diese Woche welche Aufgabe macht. Die Wochen danach rotieren ganz normal weiter.",
+    "whoDoes": "Wer macht {{chore}}?",
+    "saving": "Wird gespeichert…"
   },
   "myWg": {
     "yourWg": "Deine WG",

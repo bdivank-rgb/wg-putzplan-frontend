@@ -6,7 +6,7 @@ import { Check } from 'lucide-react'
 import ErrorMessage from '../components/ErrorMessage'
 import PageHeader from '../components/PageHeader'
 import WeekCard from '../components/rotation/WeekCard'
-import { getPlanPreview, type PlanPreview } from '../api'
+import { editWeek, getFlatmates, getPlanPreview, type Flatmate, type PlanPreview } from '../api'
 import { getFlatmateId, getHouseholdId } from '../storage'
 import { isoWeek, mondayOf, parseIsoDate, toIsoDate, weekRange } from '../dates'
 
@@ -16,16 +16,26 @@ export default function RotationPage() {
   const myId = getFlatmateId()
 
   const [preview, setPreview] = useState<PlanPreview | null>(null)
+  const [flatmates, setFlatmates] = useState<Flatmate[]>([])
   const [error, setError] = useState<string | null>(null)
   const [onlyMine, setOnlyMine] = useState(false)
   // Changing this number loads the data again (used by "Try again")
   const [reloadCount, setReloadCount] = useState(0)
 
   useEffect(() => {
-    getPlanPreview(householdId)
-      .then(setPreview)
+    Promise.all([getPlanPreview(householdId), getFlatmates(householdId)])
+      .then(([previewData, flatmateData]) => {
+        setPreview(previewData)
+        setFlatmates(flatmateData)
+      })
       .catch((err) => setError(err instanceof Error ? err.message : t('errors.generic')))
   }, [householdId, reloadCount, t])
+
+  // Saves an edited week, then loads the rotation again so every card shows the new state
+  async function saveWeek(weekStart: string, entries: { taskId: number; flatmateId: number }[]) {
+    await editWeek(householdId, weekStart, entries)
+    setPreview(await getPlanPreview(householdId))
+  }
 
   function tryAgain() {
     setError(null)
@@ -118,6 +128,9 @@ export default function RotationPage() {
               myCount={mine.length}
               isCurrent={toIsoDate(week.monday) === currentMonday}
               myId={myId}
+              allEntries={week.entries}
+              flatmates={flatmates}
+              onSave={(entries) => saveWeek(toIsoDate(week.monday), entries)}
             />
           )
         })}
