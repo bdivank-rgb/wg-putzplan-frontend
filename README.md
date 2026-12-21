@@ -1,75 +1,57 @@
-# React + TypeScript + Vite
+# WG Putzplan – Frontend
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+React frontend for **WG Putzplan**, a fair cleaning rotation for shared flats (WGs).
 
-Currently, two official plugins are available:
+🔗 **Live app:** https://wg-putzplan-frontend.vercel.app
+⚙️ **Backend repo (Spring Boot):** https://github.com/bdivank-rgb/wg-putzplan
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Features
+- **Onboarding:** create a WG or join with an invite link / code
+- **This week:** your chores ("Your turn") and the whole WG at a glance, tick chores off
+- **Rotation:** the next 4 weeks, filter "only my chores", **edit a week** manually
+- **Stats:** done / open chores per person
+- **My WG:** invite link, flatmates, chores, rename yourself or leave the WG
+- **English / German**, works on desktop and mobile
 
-## React Compiler
+## Tech stack
+- **React 19 + TypeScript**, built with **Vite**
+- **Tailwind CSS v4** for styling
+- **React Router** for pages, **react-i18next** for EN/DE
+- Deployed on **Vercel**
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## How it was built
+The frontend was **created with AI (Claude Code)** – including the UI and the connection
+to the backend API. My focus is the **backend** (Spring Boot, see the backend repo),
+which I built myself.
 
-## Expanding the ESLint configuration
+My part on the frontend side:
+- deciding the features, screens and user flows (e.g. "Edit week" came from a real need in my WG)
+- choosing the design and reviewing the result
+- testing it with real users (my flatmates) and reporting the bugs that came up
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
-
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
-
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-
+## Project structure
+```
+src/
+├── api.ts          # all calls to the backend in one place
+├── pages/          # This week, Rotation, Stats, My WG, onboarding pages
+├── components/     # reusable UI parts (cards, avatars, profile sheet …)
+├── i18n/           # English and German texts
+└── storage.ts      # remembers WG and person in the browser (localStorage)
 ```
 
-You can also install [eslint-plugin-react-x](https://npmx.dev/package/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://npmx.dev/package/eslint-plugin-react-dom) for React-specific lint rules:
+## Run locally
+Requirements: Node.js, and the backend running on `http://localhost:8080`
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
-
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-
+```bash
+npm install
+npm run dev
 ```
+Open `http://localhost:5173`.
+
+**Backend URL:** set `VITE_API_URL` in a `.env` file.
+- empty (`VITE_API_URL=`) → requests go through the Vite dev proxy to `localhost:8080`
+- in production (Vercel) → the URL of the deployed backend
+
+## Known limitations
+- No login yet – the WG and person are remembered in the browser, so a second device
+  needs to join again
