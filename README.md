@@ -5,6 +5,12 @@ React frontend for **WG Putzplan**, a fair cleaning rotation for shared flats (W
 🔗 **Live app:** https://wg-putzplan-frontend.vercel.app
 ⚙️ **Backend repo (Spring Boot):** https://github.com/bdivank-rgb/wg-putzplan
 
+## Screenshots
+
+| This week | Rotation |
+|---|---|
+| ![This week](docs/this-week.png) | ![Rotation](docs/rotation.png) |
+
 ## Features
 - **Onboarding:** create a WG or join with an invite link / code
 - **This week:** your chores ("Your turn") and the whole WG at a glance, tick chores off
