@@ -163,5 +163,15 @@
     "allTimeHint": "Erledigte Aufgaben seit Gründung der WG",
     "top": "Putz-Champion",
     "empty": "Noch nichts erledigt – hak deine erste Aufgabe unter Diese Woche ab"
+  },
+  "notifications": {
+    "title": "Verpasse nie, wann du dran bist",
+    "text": "Bekomme auf diesem Gerät eine Erinnerung, wenn du mit Putzen dran bist.",
+    "button": "Benachrichtigungen aktivieren",
+    "turningOn": "Wird aktiviert…",
+    "on": "Benachrichtigungen sind auf diesem Gerät aktiv.",
+    "denied": "Benachrichtigungen sind blockiert. Erlaube sie für diese Seite in den Browser-Einstellungen und versuch es nochmal.",
+    "failed": "Das hat nicht geklappt. Bitte versuch es später nochmal.",
+    "iosHint": "Auf dem iPhone: Tippe auf Teilen, dann auf „Zum Home-Bildschirm“. Öffne WG Putzplan über den Home-Bildschirm und aktiviere dort die Benachrichtigungen."
   }
 }

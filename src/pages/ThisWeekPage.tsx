@@ -7,6 +7,7 @@ import ErrorMessage from '../components/ErrorMessage'
 import YourTurnCard from '../components/thisWeek/YourTurnCard'
 import WholeWgList from '../components/thisWeek/WholeWgList'
 import NextWeekBox from '../components/thisWeek/NextWeekBox'
+import NotificationsCard from '../components/thisWeek/NotificationsCard'
 import { getFlatmates, getHousehold, getPlan, getPlanPreview, type Flatmate, type PlanEntry } from '../api'
 import { getFlatmateId, getHouseholdId } from '../storage'
 import PageHeader from '../components/PageHeader'
@@ -132,6 +133,8 @@ export default function ThisWeekPage() {
   return (
     <div className="flex flex-col gap-6">
       {header}
+
+      <NotificationsCard />
 
       <div className="grid gap-6 lg:grid-cols-2 lg:items-start">
         {/* Left column: the "tiled wall" panel with a tape strip on top */}

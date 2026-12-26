@@ -163,5 +163,15 @@
     "allTimeHint": "Chores done since the WG started",
     "top": "Top cleaner",
     "empty": "No chores done yet – tick your first one on This week"
+  },
+  "notifications": {
+    "title": "Never miss your turn",
+    "text": "Get a reminder on this device when it's your turn to clean.",
+    "button": "Turn on notifications",
+    "turningOn": "Turning on…",
+    "on": "Notifications are on for this device.",
+    "denied": "Notifications are blocked. Allow them for this site in your browser settings, then try again.",
+    "failed": "That didn't work. Please try again later.",
+    "iosHint": "On iPhone: tap Share, then \"Add to Home Screen\". Open WG Putzplan from your Home Screen and turn notifications on there."
   }
 }

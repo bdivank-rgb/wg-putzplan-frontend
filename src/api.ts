@@ -181,3 +181,16 @@ export function markAssignmentDone(id: number) {
 export function getStats(householdId: number) {
   return request<Stats[]>(`/api/stats?householdId=${householdId}`)
 }
+
+// ---------- Push notifications ----------
+
+export type PushSubscriptionRequest = {
+  flatmateId: number
+  endpoint: string
+  keys: { p256dh: string; auth: string }
+}
+
+// Saves this device's push subscription for the flatmate (the backend updates it if it already exists)
+export function subscribeToPush(subscription: PushSubscriptionRequest) {
+  return request<void>('/api/push/subscribe', 'POST', subscription)
+}
