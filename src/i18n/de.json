@@ -36,7 +36,9 @@
     "heading": "Faire Aufgaben für deine WG.",
     "subtext": "Alle sind automatisch abwechselnd dran. Du siehst nur, was diese Woche deins ist.",
     "createButton": "WG erstellen",
-    "joinButton": "Ich habe einen Einladungscode"
+    "joinButton": "Ich habe einen Einladungscode",
+    "alreadyMemberText": "Schon in einer WG?",
+    "alreadyMemberLink": "Weiter als du selbst"
   },
   "create": {
     "step": "Schritt 1 von 2",
@@ -76,7 +78,16 @@
     "yourName": "Dein Name",
     "yourNameHint": "So sehen dich deine Mitbewohner.",
     "submit": "WG beitreten",
-    "footer": "Kein Code? Frag eine Mitbewohnerin oder einen Mitbewohner nach dem Einladungslink."
+    "footer": "Kein Code? Frag eine Mitbewohnerin oder einen Mitbewohner nach dem Einladungslink.",
+    "alreadyMember": "Schon in dieser WG? Weiter als du selbst",
+    "newMember": "Neu hier? Mit deinem Namen beitreten",
+    "existingLabel": "Willkommen zurück",
+    "existingHeading": "Finde deine WG",
+    "findWg": "Meine WG finden",
+    "whoAreYou": "Wer bist du?",
+    "whoAreYouHint": "Wähle deinen Namen, um auf diesem Gerät weiterzumachen.",
+    "noFlatmates": "In dieser WG gibt es noch keine Mitbewohner.",
+    "otherCode": "Anderen Code verwenden"
   },
   "pages": {
     "thisWeek": "Diese Woche",

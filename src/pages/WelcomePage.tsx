@@ -1,4 +1,5 @@
-// First screen: explains the app and offers "Create a WG" or "I have an invite code".
+// First screen: explains the app and offers "Create a WG", "I have an invite code"
+// or "I'm already in a WG" (log in again on a new device / the iPhone Home Screen app).
 import { Link } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
 import OnboardingLayout from '../components/OnboardingLayout'
@@ -33,6 +34,13 @@ export default function WelcomePage() {
           {t('welcome.joinButton')}
         </Link>
       </div>
+
+      <p className="mt-6 text-center text-sm">
+        <span className="text-muted">{t('welcome.alreadyMemberText')}</span>{' '}
+        <Link to="/join?existing=1" className="font-semibold underline">
+          {t('welcome.alreadyMemberLink')}
+        </Link>
+      </p>
     </OnboardingLayout>
   )
 }

@@ -108,6 +108,11 @@ export function getHousehold(id: number) {
   return request<Household>(`/api/households/${id}`)
 }
 
+// Finds a WG by its invite code without joining it (used by "Already in this WG?")
+export function getHouseholdByInviteCode(inviteCode: string) {
+  return request<Household>(`/api/households/invite/${encodeURIComponent(inviteCode)}`)
+}
+
 // ---------- Flatmates ----------
 
 export function getFlatmates(householdId: number) {

@@ -36,7 +36,9 @@
     "heading": "Fair chores for your WG.",
     "subtext": "Everyone takes turns automatically. You only see what is yours this week.",
     "createButton": "Create a WG",
-    "joinButton": "I have an invite code"
+    "joinButton": "I have an invite code",
+    "alreadyMemberText": "Already in a WG?",
+    "alreadyMemberLink": "Continue as yourself"
   },
   "create": {
     "step": "Step 1 of 2",
@@ -76,7 +78,16 @@
     "yourName": "Your name",
     "yourNameHint": "This is how your flatmates will see you.",
     "submit": "Join WG",
-    "footer": "No code? Ask a flatmate for the invite link."
+    "footer": "No code? Ask a flatmate for the invite link.",
+    "alreadyMember": "Already in this WG? Continue as yourself",
+    "newMember": "New here? Join with your name",
+    "existingLabel": "Welcome back",
+    "existingHeading": "Find your WG",
+    "findWg": "Find my WG",
+    "whoAreYou": "Who are you?",
+    "whoAreYouHint": "Pick your name to continue on this device.",
+    "noFlatmates": "No flatmates found in this WG yet.",
+    "otherCode": "Use a different code"
   },
   "pages": {
     "thisWeek": "This week",
