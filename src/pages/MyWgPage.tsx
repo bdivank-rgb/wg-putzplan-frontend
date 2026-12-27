@@ -1,5 +1,6 @@
 // My WG: invite code, flatmates and chores (add / rename / delete).
 import { useEffect, useState } from 'react'
+import { Link } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
 import ErrorMessage from '../components/ErrorMessage'
 import PageHeader from '../components/PageHeader'
@@ -80,6 +81,9 @@ export default function MyWgPage() {
           onTasksChange={(tasks) => setData({ ...data, tasks })}
         />
       </div>
+      <p className="text-center text-xs text-muted">
+        <Link to="/privacy" className="underline">{t('privacy.link')}</Link>
+      </p>
     </div>
   )
 }

@@ -11,6 +11,7 @@ import ThisWeekPage from './pages/ThisWeekPage'
 import RotationPage from './pages/RotationPage'
 import StatsPage from './pages/StatsPage'
 import MyWgPage from './pages/MyWgPage'
+import PrivacyPage from './pages/PrivacyPage'
 
 export default function App() {
   return (
@@ -21,6 +22,7 @@ export default function App() {
         <Route path="/create" element={<CreatePage />} />
         <Route path="/join" element={<JoinPage />} />
         <Route path="/join/:code" element={<JoinPage />} />
+        <Route path="/privacy" element={<PrivacyPage />} />
         <Route
           path="/share"
           element={

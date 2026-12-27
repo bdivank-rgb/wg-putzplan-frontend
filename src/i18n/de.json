@@ -30,6 +30,9 @@
     "plants": "Pflanzen",
     "shopping": "Einkaufen"
   },
+  "privacy": {
+    "link": "Datenschutz"
+  },
   "welcome": {
     "previewLabel": "Diese Woche",
     "previewText": "{{chore}} ist deins",
